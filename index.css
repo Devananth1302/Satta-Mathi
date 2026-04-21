@@ -1,0 +1,16 @@
+// filepath: c:\Users\TEST\legal-agent\src\index.css
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #0b1220;
+  --slate-800: #1f2937;
+  --gold: #D4AF37;
+}
+
+html, body, #root { height: 100%; }
+
+* { box-sizing: border-box; }
+
+.scrollbar-hidden::-webkit-scrollbar { display: none; }
